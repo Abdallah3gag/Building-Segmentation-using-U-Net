@@ -119,4 +119,3 @@ A U-Net model with a ResNet34 encoder was successfully trained for building segm
 
 ---
 
-Abdallah
